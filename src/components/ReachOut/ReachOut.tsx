@@ -30,7 +30,7 @@ export default function ReachOut() {
                   <fieldset>
                     <input
                       name="email"
-                      type="email"
+                      type="text"
                       className="form-control"
                       id="email"
                       placeholder="Your Email"
@@ -42,10 +42,12 @@ export default function ReachOut() {
                   <fieldset>
                     <input
                       name="number"
-                      type="text"
+                      type="tel"
                       className="form-control"
                       id="number"
                       placeholder="Phone Number"
+                      pattern="[0-9\-\+\s\(\)]{7,}"
+                      maxLength={20}
                       required
                     />
                   </fieldset>
