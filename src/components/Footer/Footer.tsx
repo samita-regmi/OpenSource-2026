@@ -1,6 +1,8 @@
 import "./Footer.css";
 
 export default function Footer() {
+  const currentYear = new Date().getFullYear();
+
   return (
     <footer>
       <div className="container">
@@ -36,8 +38,8 @@ export default function Footer() {
         <div className="row">
           <div className="col-md-12">
             <p>
-              <i className="fa fa-copyright"></i> 2024 PDSC Nepal. All Rights
-              Reserved.
+              <i className="fa fa-copyright"></i> {currentYear} PDSC Nepal. All
+              Rights Reserved.
             </p>
           </div>
         </div>
