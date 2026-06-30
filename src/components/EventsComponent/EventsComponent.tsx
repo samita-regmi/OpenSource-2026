@@ -3,7 +3,7 @@ import { EventsData } from "./EventsData";
 
 const EventsComponent = () => {
   return (
-    <section className="section events" data-section="section4">
+    <section className="section events" data-section="section4-events">
       <div className="section-heading">
         <h2>Our Events</h2>
       </div>
