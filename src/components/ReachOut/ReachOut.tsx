@@ -8,7 +8,7 @@ export default function ReachOut() {
         <div className="row">
           <div className="col-md-12">
             <div className="section-heading">
-              <h2>Let’s Keep In Touch</h2>
+              <h2>Let's Keep In Touch</h2>
             </div>
           </div>
           <div className="col-md-6">
@@ -30,7 +30,7 @@ export default function ReachOut() {
                   <fieldset>
                     <input
                       name="email"
-                      type="text"
+                      type="email"
                       className="form-control"
                       id="email"
                       placeholder="Your Email"
